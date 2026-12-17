@@ -1,10 +1,10 @@
 ---
 title: 三博SEEG报告语料归纳
-type: literature
+type: research
 product: NeuroFusion
 status: done
 date: 2026-11-25
-tags: [文献, 语料, 报告]
+tags: [调研, 语料, 报告]
 summary: 三博5份真实报告语料：间期11项/发作期15项/模式词五档
 ---
 

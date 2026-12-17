@@ -27,4 +27,4 @@ summary: SEEG无官方模板；中国共识2022七要点+IFCN2026术语+法国�
 
 ## 相关笔记
 
-- [[文献-NeuroFusion-三博SEEG报告语料归纳]] · [[需求-NeuroFusion-AI-SEEG报告内容设计方案]]
+- [[调研-NeuroFusion-三博SEEG报告语料归纳]] · [[需求-NeuroFusion-AI-SEEG报告内容设计方案]]
