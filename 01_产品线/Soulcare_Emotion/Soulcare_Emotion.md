@@ -1,5 +1,5 @@
 ---
-title: Soulcare_Emotion
+title: Soulcare Emotion
 type: product
 product: Soulcare
 status: active
@@ -7,20 +7,28 @@ date: 2026-12-17
 tags: [产品线]
 ---
 
-# Soulcare_Emotion
+# Soulcare Emotion
 
-## 定位
+抑郁相关的脑电辅助评估产品（主人 2026-12-17 列的五条产品线中未含此项，暂独立存放，归属待确认）。
 
-（待补）抑郁检测。
+## 指标与输出
 
+- 4 个脑网络指标：默认网络时序不稳定性、额顶网络相干性波动、背侧注意网络振荡偏移、全脑静息态活动
+- 输出：4 级分类（双相 / 单相 / 待查 / 无异常）
 
-## 本产品线笔记
+## 资质与适用
 
-```dataview
-LIST
-FROM "01_产品线/Soulcare_Emotion"
-WHERE file.name != this.file.name
-SORT file.mtime DESC
-```
+- 三类证
+- 适用年龄 18–60 岁
+- 输入支持 4 种格式
+
+## 模块
+
+- 采集模块（二类证）
+- 回放模块
+
+## 相关笔记
+
+- [[各产品线算法能力汇总]]
 
 返回 [[_MOC_产品线]]

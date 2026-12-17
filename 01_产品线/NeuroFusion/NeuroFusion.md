@@ -1,5 +1,5 @@
 ---
-title: SEEG融合可视化
+title: NeuroFusion
 type: product
 product: SEEG
 status: active
@@ -7,16 +7,15 @@ date: 2026-12-17
 tags: [产品线]
 ---
 
-# SEEG融合可视化
+# NeuroFusion（SEEG 与灵融）
 
 ## 定位
 
-颅内电极（SEEG）场景的专用分析与手术规划系统：多模态影像融合 + 电极三维可视化 + AI 定量分析。对外产品行名称统一写 **SEEG 融合可视化和手术规划系统**（状态：已部署，升级中）。
+颅内电极（SEEG）场景的多模态分析平台：影像融合 + 电极三维可视化 + AI 定量分析 + 虚拟手术规划。**SEEG 与灵融是同一个产品**，NeuroFusion 是统一品牌。
 
 ## 统一口径（对外必读）
 
-宣武医院版本与灵融 NeuroFusion **本质是同一个产品**，产品层面不做区分：
-
+- 产品行名称：**SEEG 融合可视化和手术规划系统**（状态：已部署，升级中）
 - **宣武** = 落地项目背书（「已在宣武医院功能神经外科临床落地」）
 - **灵融 NeuroFusion** = 产品名称与升级迭代形态，未完成部分如实标注开发验证阶段
 
@@ -31,6 +30,7 @@ tags: [产品线]
 - 触点 MNI 标准脑映射导出（CSV/XLSX、Slicer fcsv+mrk.json、BIDS electrodes.tsv、JSON）
 - AI 图表导出（PNG/SVG/CSV）、3D 翻转录制（MP4 720p/24fps）
 - 虚拟手术规划：脑区参考、区域布尔运算 → [[宣武SEEG-手术模拟区域设计]]
+- 频域功能连接分析（PLI 等）
 
 ## AI 定量分析（验证状态，决定能不能对外宣称）
 
@@ -42,9 +42,9 @@ tags: [产品线]
 | 脆弱性分析 | 76% 复现审计，宣称需谨慎 |
 | 非周期分析 | 不设 AUC 线，探索阶段 |
 
-金标准 = Engel I+2+1 盲判 ≥12 月随访；路径 Phase 0 摸底 → Phase 1 回顾性 40–60 例 → Phase 2 前瞻性。
+金标准 = Engel I+2+1 盲判 ≥12 月随访；路径 Phase 0 摸底 → Phase 1 回顾性 40–60 例 → Phase 2 前瞻性。完整算法口径见 [[各产品线算法能力汇总]]。
 
-## 升级方向（灵融 NeuroFusion）
+## 升级方向
 
 五类 AI 定量分析、虚拟手术规划（脑区参考 + 布尔运算）、DSI/MEG 多模态扩展、DK/BA 图谱皮层着色、模型中心 / 科研分析 / 报告中心。
 
@@ -52,14 +52,14 @@ tags: [产品线]
 
 - 通用主版本：`Apollo_SEEG.html` v9.154 → [[SEEG通用原型与需求说明书]]
 - 宣武版：V1.2.67 → [[宣武SEEG融合复刻原型]]
-- 需求基线：需求说明书 V1.6_v9.153（222 条）→ [[SEEG通用原型与需求说明书]]
+- 需求基线：需求说明书 V1.6_v9.153（222 条）
 - 售前功能清单：[[SEEG-产品功能清单V2.2]]
 
 ## 本产品线笔记
 
 ```dataview
 LIST
-FROM "01_产品线/SEEG融合可视化"
+FROM "01_产品线/NeuroFusion"
 WHERE file.name != this.file.name
 SORT file.mtime DESC
 ```
