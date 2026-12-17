@@ -5,7 +5,7 @@ product: NeuroFusion
 status: active
 date: 2026-12-17
 tags: [产品线, 算法, NeuroFusion]
-summary: 六算法窗口与粒度：HFO逐采样点/Aperiodic·SourceSink 60s/NF 125ms/SEEG-Net 1s
+summary: 六类算法窗口与粒度：HFEI=致痫指数(旧版高频)、SEEG-Net=棘波第6类；HFO逐采样点、SS/Aperiodic 60s
 ---
 
 # NeuroFusion 算法计算窗口与输出粒度
@@ -19,22 +19,29 @@ summary: 六算法窗口与粒度：HFO逐采样点/Aperiodic·SourceSink 60s/NF
 | HFO | 检测在输入片段内逐采样点进行；间隔小于 20 ms 的连续命中会合并，保留持续 50–200 ms 的事件 | 事件起止时间按采样点记录；整段分析按 60 秒片段汇总每个通道的 HFO 次数 |
 | Aperiodic（非周期） | 整段分析每 60 秒一个片段；内部 Welch PSD 使用 2 秒窗、1 秒重叠 | 每 60 秒输出一个结果 |
 | SourceSink（SS） | 整段分析每 60 秒一个片段；内部按 0.5 秒窗计算，再对片段内各窗取平均 | 每 60 秒输出一个结果 |
-| HFEI | 高频能量使用 0.5 秒窗；指数中的能量取通道起始后的 0.25 秒 | 能量时序按采样点计算，最终主要输出各通道指数 |
+| HFEI（致痫指数·高频版） | 高频能量使用 0.5 秒窗；指数中的能量取通道起始后的 0.25 秒 | 能量时序按采样点计算，最终主要输出各通道指数 |
 | Neural Fragility（脆弱性） | 0.25 秒窗，0.125 秒步长 | 每 125 ms 输出一次 |
-| SEEG-Net | 2 秒窗，1 秒步长 | 每秒输出一次推理结果 |
+| SEEG-Net（棘波，第 6 类） | 2 秒窗，1 秒步长 | 每秒输出一次推理结果 |
 
 ## 要点（读表看这几条）
 
 - **粒度分三档**：采样点级（HFO 事件、HFEI 能量时序）→ 125 ms–1 s 级（Neural Fragility、SEEG-Net）→ 60 秒级（Aperiodic、SourceSink）
 - 60 秒片段类（Aperiodic / SourceSink）时间分辨率是 1 分钟，**不能用于秒级发作起始定位**；事件级定位靠 HFO 事件起止与 SEEG-Net 逐秒推理
 - HFO 有合并规则（间隔 <20 ms 合并）与持续时间窗（50–200 ms）；引用 HFO 次数时要写明是「按 60 秒片段汇总每通道次数」，不是原始命中数
-- HFEI 的能量时序按采样点算，但指数取「通道起始后 0.25 秒」的能量 → 依赖起始判定（与 EI 同源，待确认）
+- HFEI 的能量时序按采样点算，但指数取「通道起始后 0.25 秒」的能量 → 依赖通道起始判定；HFEI 是致痫指数的高频版，不是独立算法
 - Neural Fragility 每 125 ms 输出一次，是六者里最密的一档
+
+## 算法名口径（2026-12-17 主人确认）
+
+- **HFEI = 致痫指数（Epileptogenicity Index）**：旧版致痫指数只算高频段，所以全称写作 HFEI；**新算法版本补了全频段的 EI 计算** → 现在致痫指数分「全频段 EI」与「HFEI（高频版）」两种
+- **SEEG-Net = 棘波算法**，是 NeuroFusion 的**第六类算法**（棘波检测，非 AI 定量五类之一）
+- 六类算法：EI（含全频段 EI 与 HFEI）/ HFO / SourceSink（SS）/ Neural Fragility（脆弱性）/ Aperiodic（非周期）/ SEEG-Net（棘波）
 
 ## 待确认
 
-- HFEI、SEEG-Net 不在现有「五类 AI 定量分析（EI / HFO / SS / 脆弱性 / 非周期）」清单里：HFEI 是否就是 EI 的高频能量部分？SEEG-Net 是新增深度模型（用于发作起始区预测）吗？
-- 表里没有 EI 行 → EI 的窗口与粒度待补
+- 表里没有全频段 EI 行 → 全频段 EI 的计算窗口与输出粒度待补（HFEI 行只覆盖高频版）
+- SEEG-Net（棘波）的验证状态 / 能否对外宣称待补
+- 「五类 AI 定量分析」的旧提法（EI / HFO / SS / 脆弱性 / 非周期）已被六类口径取代，2026-12-17 更正
 - 这是内部算法规格，对外材料只引能力与验证状态，不引窗口参数
 
 ## 关联
