@@ -1,7 +1,7 @@
 ---
 title: SEEG通用原型与需求说明书
 type: project
-product: SEEG
+product: NeuroFusion
 status: active
 date: 2026-12-17
 tags: [项目, 原型, 需求文档]
@@ -46,6 +46,6 @@ tags: [项目, 原型, 需求文档]
 
 ## 相关笔记
 
-- 需求与原型同步规则 → [[原型与需求文档维护规范]]
-- 宣武线 → [[宣武SEEG融合复刻原型]]
+- 需求与原型同步规则 → [[规范-通用-原型与需求文档维护规范]]
+- 宣武线 → [[项目-NeuroFusion-宣武融合复刻原型]]
 - 产品口径 → [[NeuroFusion]]

@@ -1,7 +1,7 @@
 ---
 title: NeuroFusion
 type: product
-product: SEEG
+product: NeuroFusion
 status: active
 date: 2026-12-17
 tags: [产品线]
@@ -19,7 +19,7 @@ tags: [产品线]
 - **宣武** = 落地项目背书（「已在宣武医院功能神经外科临床落地」）
 - **灵融 NeuroFusion** = 产品名称与升级迭代形态，未完成部分如实标注开发验证阶段
 
-详见 [[对外口径与合规红线]]
+详见 [[规范-通用-对外口径与合规红线]]
 
 ## 核心功能
 
@@ -29,7 +29,7 @@ tags: [产品线]
 - DSI 白质纤维：全脑 + 10 束（CST/AF/SLF I-III/UF/ILF/IFOF/CG/Fx/OR/CC）
 - 触点 MNI 标准脑映射导出（CSV/XLSX、Slicer fcsv+mrk.json、BIDS electrodes.tsv、JSON）
 - AI 图表导出（PNG/SVG/CSV）、3D 翻转录制（MP4 720p/24fps）
-- 虚拟手术规划：脑区参考、区域布尔运算 → [[宣武SEEG-手术模拟区域设计]]
+- 虚拟手术规划：脑区参考、区域布尔运算 → [[需求-NeuroFusion-手术模拟区域设计]]
 - 频域功能连接分析（PLI 等）
 
 ## AI 定量分析（验证状态，决定能不能对外宣称）
@@ -42,7 +42,7 @@ tags: [产品线]
 | 脆弱性分析 | 76% 复现审计，宣称需谨慎 |
 | 非周期分析 | 不设 AUC 线，探索阶段 |
 
-金标准 = Engel I+2+1 盲判 ≥12 月随访；路径 Phase 0 摸底 → Phase 1 回顾性 40–60 例 → Phase 2 前瞻性。完整算法口径见 [[各产品线算法能力汇总]]。
+金标准 = Engel I+2+1 盲判 ≥12 月随访；路径 Phase 0 摸底 → Phase 1 回顾性 40–60 例 → Phase 2 前瞻性。完整算法口径见 [[产品-通用-各产品线算法能力汇总]]。
 
 ## 升级方向
 
@@ -50,10 +50,10 @@ tags: [产品线]
 
 ## 产品形态与现状
 
-- 通用主版本：`Apollo_SEEG.html` v9.154 → [[SEEG通用原型与需求说明书]]
-- 宣武版：V1.2.67 → [[宣武SEEG融合复刻原型]]
+- 通用主版本：`Apollo_SEEG.html` v9.154 → [[项目-NeuroFusion-通用原型与需求说明书]]
+- 宣武版：V1.2.67 → [[项目-NeuroFusion-宣武融合复刻原型]]
 - 需求基线：需求说明书 V1.6_v9.153（222 条）
-- 售前功能清单：[[SEEG-产品功能清单V2.2]]
+- 售前功能清单：[[产品-NeuroFusion-功能清单V2.2]]
 
 ## 本产品线笔记
 

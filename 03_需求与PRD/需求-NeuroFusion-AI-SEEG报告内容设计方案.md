@@ -1,7 +1,7 @@
 ---
 title: AI-SEEG报告内容设计方案
 type: requirement
-product: SEEG
+product: NeuroFusion
 status: draft
 date: 2026-11-25
 tags: [需求, 报告]
@@ -21,6 +21,6 @@ tags: [需求, 报告]
 
 ## 相关笔记
 
-- 语料来源 → [[三博SEEG报告语料归纳]]
-- 书写规范依据 → [[SEEG报告撰写规范溯源]]
-- 落地载体 → [[Apollo报告模块原型]]
+- 语料来源 → [[文献-NeuroFusion-三博SEEG报告语料归纳]]
+- 书写规范依据 → [[文献-NeuroFusion-SEEG报告撰写规范溯源]]
+- 落地载体 → [[项目-Apollo-报告模块原型]]

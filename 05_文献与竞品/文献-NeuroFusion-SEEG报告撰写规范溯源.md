@@ -1,7 +1,7 @@
 ---
 title: SEEG报告撰写规范溯源
 type: literature
-product: SEEG
+product: NeuroFusion
 status: done
 date: 2026-11-24
 tags: [文献, 指南, 报告]
@@ -26,4 +26,4 @@ tags: [文献, 指南, 报告]
 
 ## 相关笔记
 
-- [[三博SEEG报告语料归纳]] · [[AI-SEEG报告内容设计方案]]
+- [[文献-NeuroFusion-三博SEEG报告语料归纳]] · [[需求-NeuroFusion-AI-SEEG报告内容设计方案]]

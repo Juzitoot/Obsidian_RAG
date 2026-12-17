@@ -1,7 +1,7 @@
 ---
 title: 宣武SEEG融合复刻原型
 type: project
-product: SEEG
+product: NeuroFusion
 status: active
 date: 2026-12-17
 tags: [项目, 原型]
@@ -43,5 +43,5 @@ tags: [项目, 原型]
 
 ## 相关笔记
 
-- [[NeuroFusion]] · [[SEEG通用原型与需求说明书]]
-- [[宣武SEEG-手术模拟区域设计]]
+- [[NeuroFusion]] · [[项目-NeuroFusion-通用原型与需求说明书]]
+- [[需求-NeuroFusion-手术模拟区域设计]]

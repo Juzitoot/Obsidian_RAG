@@ -1,7 +1,7 @@
 ---
 title: 桌面vsWeb形态评估
 type: project
-product: SEEG
+product: NeuroFusion
 status: done
 date: 2026-12-09
 tags: [项目, 架构选型]
@@ -24,4 +24,4 @@ DSI 实测：打开 11.3 s、关闭 633 s、旋转 3 fps，但解码只占 65 ms
 
 ## 相关笔记
 
-- [[NeuroFusion]] · [[SEEG通用原型与需求说明书]]
+- [[NeuroFusion]] · [[项目-NeuroFusion-通用原型与需求说明书]]

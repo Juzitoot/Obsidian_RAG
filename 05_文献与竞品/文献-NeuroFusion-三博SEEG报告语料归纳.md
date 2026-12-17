@@ -1,7 +1,7 @@
 ---
 title: 三博SEEG报告语料归纳
 type: literature
-product: SEEG
+product: NeuroFusion
 status: done
 date: 2026-11-25
 tags: [文献, 语料, 报告]
@@ -36,4 +36,4 @@ ACNS 危重症脑电术语 2021：散发用时间锚点四档；模式类用占�
 
 ## 相关笔记
 
-- [[SEEG报告撰写规范溯源]] · [[AI-SEEG报告内容设计方案]]
+- [[文献-NeuroFusion-SEEG报告撰写规范溯源]] · [[需求-NeuroFusion-AI-SEEG报告内容设计方案]]

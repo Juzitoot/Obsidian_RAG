@@ -1,7 +1,7 @@
 ---
 title: 宣武SEEG-手术模拟区域设计
 type: requirement
-product: SEEG
+product: NeuroFusion
 status: draft
 date: 2026-09-20
 tags: [需求, 手术规划]
@@ -27,4 +27,4 @@ tags: [需求, 手术规划]
 
 ## 相关笔记
 
-- [[宣武SEEG融合复刻原型]] · [[NeuroFusion]]
+- [[项目-NeuroFusion-宣武融合复刻原型]] · [[NeuroFusion]]
