@@ -5,6 +5,7 @@ product: Apollo
 status: draft
 date: 2026-09-20
 tags: [需求, PRD, NICU]
+summary: PRD V1.0：异常放电+发作事件；δ刷列P0算法需求排除
 ---
 
 # 新生儿脑电 AI 自动报告

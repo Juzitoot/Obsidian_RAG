@@ -5,6 +5,7 @@ product: NeuroFusion
 status: active
 date: 2026-12-17
 tags: [产品线]
+summary: 颅内SEEG多模态平台：融合+电极三维+AI定量+虚拟手术规划；SEEG与灵融是同一产品
 ---
 
 # NeuroFusion（SEEG 与灵融）

@@ -5,6 +5,7 @@ product: NeuroFusion
 status: draft
 date: 2026-09-20
 tags: [需求, 手术规划]
+summary: 虚拟手术规划脑区参考：引用式数据+二级脑区+边界吸附
 ---
 
 # 宣武 SEEG · 手术模拟区域设计

@@ -5,6 +5,7 @@ product: NeuroFusion
 status: active
 date: 2026-12-17
 tags: [项目, 原型, 需求文档]
+summary: 通用主版本 Apollo_SEEG.html v9.154 + 需求说明书V1.6（222条/98页）
 ---
 
 # SEEG通用原型与需求说明书

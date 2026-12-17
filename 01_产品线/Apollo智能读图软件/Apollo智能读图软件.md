@@ -5,6 +5,7 @@ product: Apollo
 status: active
 date: 2026-12-17
 tags: [产品线]
+summary: 临床脑电读图工作站：管理-读图-报告，门诊+ICU双版，头皮+颅内都支持
 ---
 
 # Apollo智能读图软件

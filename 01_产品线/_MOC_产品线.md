@@ -3,6 +3,7 @@ title: 产品线 MOC
 type: moc
 date: 2026-12-17
 tags: [moc]
+summary: 产品线 MOC：六条产品线 + 跨产品线通用入口
 ---
 
 # 产品线 MOC
@@ -24,6 +25,8 @@ tags: [moc]
 - [[文献-通用-脑电高证据指标体系]]
 
 ## 全部产品线笔记
+
+> 下面的 dataview 是给主人看的视图，Agent 读不到结果，以上面的清单为准。
 
 ```dataview
 TABLE product, status, date

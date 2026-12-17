@@ -5,6 +5,7 @@ product: NeuroFusion
 status: done
 date: 2026-11-24
 tags: [文献, 指南, 报告]
+summary: SEEG无官方模板；中国共识2022七要点+IFCN2026术语+法国指南2018
 ---
 
 # SEEG 报告撰写规范溯源

@@ -5,6 +5,7 @@ product: Apollo
 status: done
 date: 2026-11-02
 tags: [产品线, AI能力]
+summary: AI 9个原子能力A1–A9→71输出字段，成人/新生儿/颅内三套模板
 ---
 
 # Apollo AI 能力图谱与边界（V2.0）

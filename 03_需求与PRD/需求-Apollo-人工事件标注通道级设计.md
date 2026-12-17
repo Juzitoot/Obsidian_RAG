@@ -5,6 +5,7 @@ product: Apollo
 status: draft
 date: 2026-09-20
 tags: [需求, 交互设计]
+summary: 事件按物理电极对存储、三条标注路径；V1.0待评审，5个待决策点
 ---
 
 # Apollo 人工事件标注 · 通道级标记

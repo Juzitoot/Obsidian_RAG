@@ -5,6 +5,7 @@ product: NeuroFusion
 status: draft
 date: 2026-11-25
 tags: [需求, 报告]
+summary: V1.5待评审：间期11项+发作期15项，模式词五档+句式替换
 ---
 
 # AI-SEEG 报告内容设计方案

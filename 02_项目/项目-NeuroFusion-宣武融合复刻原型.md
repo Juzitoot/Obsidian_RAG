@@ -5,6 +5,7 @@ product: NeuroFusion
 status: active
 date: 2026-12-17
 tags: [项目, 原型]
+summary: 宣武PRD一比一复刻，V1.2.67，线上 tcxz6tkgyj.page.coze.site
 ---
 
 # 宣武SEEG融合复刻原型

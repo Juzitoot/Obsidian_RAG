@@ -5,6 +5,7 @@ product: NeuroFusion
 status: done
 date: 2026-10-21
 tags: [产品线, 售前]
+summary: 5模块29功能点（25就绪+4规划），必要组成12+可选升级17，5套拼包
 ---
 
 # SEEG 产品功能清单 V2.2

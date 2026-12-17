@@ -5,6 +5,7 @@ product: NeuroFusion
 status: done
 date: 2026-12-09
 tags: [项目, 架构选型]
+summary: 结论混合C（桌面主路径+Web协同）；瓶颈在逐对象渲染，先修渲染再谈迁形态
 ---
 
 # 桌面 vs Web 形态评估

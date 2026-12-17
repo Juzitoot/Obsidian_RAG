@@ -5,6 +5,7 @@ product: 脑电图机
 status: active
 date: 2026-12-17
 tags: [产品线]
+summary: 脑电图机采集端+Artemis软件：AD早期筛查（13参数）与抑郁相关评估
 ---
 
 # 数字化脑电图机 + Artemis

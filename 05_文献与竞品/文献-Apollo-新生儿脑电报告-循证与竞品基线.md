@@ -5,6 +5,7 @@ product: Apollo
 status: done
 date: 2026-09-08
 tags: [文献, 新生儿, 竞品]
+summary: 新生儿报告循证+尼高力Natus基线：波幅分级/对称vs同步/δ刷
 ---
 
 # 新生儿脑电报告：循证依据与竞品基线

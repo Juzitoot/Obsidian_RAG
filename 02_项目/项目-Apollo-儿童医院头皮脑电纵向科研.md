@@ -5,6 +5,7 @@ product: Apollo
 status: active
 date: 2026-11-23
 tags: [项目, 科研]
+summary: 十余位患儿干预前后头皮脑电配对分析；方法学风险=发育效应；39项清单已交付
 ---
 
 # 儿童医院头皮脑电纵向科研

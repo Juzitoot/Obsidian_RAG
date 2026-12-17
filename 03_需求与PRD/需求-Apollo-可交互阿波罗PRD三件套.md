@@ -5,6 +5,7 @@ product: Apollo
 status: done
 date: 2026-09-08
 tags: [需求, PRD, 产品知识]
+summary: 可交互阿波罗三份PRD：定位/Manager/Web平台；人工标注与AI双向闭环
 ---
 
 # 可交互阿波罗 PRD 三件套
