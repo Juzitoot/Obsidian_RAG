@@ -45,6 +45,8 @@ summary: 颅内SEEG多模态平台：融合+电极三维+AI定量+虚拟手术�
 
 金标准 = Engel I+2+1 盲判 ≥12 月随访；路径 Phase 0 摸底 → Phase 1 回顾性 40–60 例 → Phase 2 前瞻性。完整算法口径见 [[产品-通用-各产品线算法能力汇总]]。
 
+时间规格（计算窗口 / 步长 / 输出粒度）见 [[产品-NeuroFusion-算法窗口与输出粒度]]：HFO 逐采样点、Aperiodic/SourceSink 每 60 秒、Neural Fragility 125 ms、SEEG-Net 每秒。
+
 ## 升级方向
 
 五类 AI 定量分析、虚拟手术规划（脑区参考 + 布尔运算）、DSI/MEG 多模态扩展、DK/BA 图谱皮层着色、模型中心 / 科研分析 / 报告中心。
