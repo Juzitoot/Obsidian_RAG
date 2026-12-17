@@ -13,7 +13,7 @@ tags: [moc]
 - [[SEEG融合可视化]]
 - [[Artemis_AD检测]]
 - [[Soulcare_Emotion]]
-- [[灵厚云]]
+- [[灵犀云]]
 
 ## 全部产品线笔记
 
