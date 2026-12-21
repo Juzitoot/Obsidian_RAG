@@ -3,7 +3,7 @@ title: 文献 MOC
 type: moc
 date: 2026-12-17
 tags: [moc]
-summary: 文献分区 MOC：共识/指南/论文/循证证据 5 篇显式清单
+summary: 文献分区 MOC：共识/指南/论文/循证证据 6 篇显式清单
 ---
 
 # 文献 MOC
