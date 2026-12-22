@@ -4,11 +4,14 @@ type: requirement
 product: NeuroFusion
 status: draft
 date: 2026-11-25
+confidence: judgment
 tags: [需求, 报告]
 summary: V1.5待评审：间期11项+发作期15项，模式词五档+句式替换
 ---
 
 # AI-SEEG 报告内容设计方案
+
+> 信息性质（2026-12-22 回标）：本篇整体为【判断】——需求与设计均为人为规划，不代表已实现；引用须带「据 X（日期）设计」。已实现状态以项目笔记与原型为准。待核项见 [[规范-通用-待核台账]]。
 
 ## 状态
 

@@ -4,11 +4,14 @@ type: project
 product: NeuroFusion
 status: active
 date: 2026-12-17
+confidence: mixed
 tags: [项目, 原型]
 summary: 宣武PRD一比一复刻，V1.2.67，线上 tcxz6tkgyj.page.coze.site
 ---
 
 # 宣武SEEG融合复刻原型
+
+> 信息性质（2026-12-22 回标）：本篇为 mixed——未标【判断】的章节按【事实】读（来源见文末，数字带截至日期）；标【判断】的章节为人为判断/规划，均未验证。待核项见 [[规范-通用-待核台账]]。
 
 ## 目标
 

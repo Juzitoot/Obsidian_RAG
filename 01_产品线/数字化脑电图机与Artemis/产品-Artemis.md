@@ -4,11 +4,14 @@ type: product
 product: 脑电图机
 status: active
 date: 2026-12-22
+confidence: mixed
 tags: [产品线, 子产品, Artemis]
 summary: Artemis软件：AD早期风险筛查（Artemis 600，13项神经动力学参数，3分钟8导）+ 抑郁相关评估（4网络指标/4级分类/三类证）+ 采集与回放模块
 ---
 
 # Artemis
+
+> 信息性质（2026-12-22 回标）：本篇为 mixed——未标【判断】的章节按【事实】读（来源见文末，数字带截至日期）；标【判断】的章节为人为判断/规划，均未验证。待核项见 [[规范-通用-待核台账]]。
 
 > 数字化脑电图机与 Artemis 产品线子笔记之一（数字化脑电图机 / Artemis / 实时监测）。母页：[[数字化脑电图机与Artemis]]
 > 2026-12-17 主人更正：**没有 Soulcare Emotion 这个产品**，抑郁相关评估也是 Artemis 软件 + 对应算法实现的。

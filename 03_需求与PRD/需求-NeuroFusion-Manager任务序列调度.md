@@ -4,11 +4,14 @@ type: requirement
 product: NeuroFusion
 status: active
 date: 2026-12-17
+confidence: judgment
 tags: [需求, NeuroFusion, Manager, 任务调度]
 summary: Manager任务调度V1.1：四类任务+依赖+三档质量闸门+并行上限自动推荐+失败四类+排序
 ---
 
 # NeuroFusion · Manager 任务序列调度
+
+> 信息性质（2026-12-22 回标）：本篇整体为【判断】——需求与设计均为人为规划，不代表已实现；引用须带「据 X（日期）设计」。已实现状态以项目笔记与原型为准。待核项见 [[规范-通用-待核台账]]。
 
 依据《Manager任务序列调度设计方案 V1.1_20261217》实现，原型 v9.155 已上线。三档闸门口径（2026-12-17 主人确认）：未达入库不自动、可手动；有坏导可自动，但坏导通道不参与；并行上限自动推荐。
 

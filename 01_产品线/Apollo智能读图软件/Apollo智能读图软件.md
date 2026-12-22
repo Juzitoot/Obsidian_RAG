@@ -4,11 +4,14 @@ type: product
 product: Apollo
 status: active
 date: 2026-12-17
+confidence: mixed
 tags: [产品线]
 summary: 临床脑电读图工作站：管理-读图-报告，门诊+ICU双版，头皮+颅内都支持
 ---
 
 # Apollo智能读图软件
+
+> 信息性质（2026-12-22 回标）：本篇为 mixed——未标【判断】的章节按【事实】读（来源见文末，数字带截至日期）；标【判断】的章节为人为判断/规划，均未验证。待核项见 [[规范-通用-待核台账]]。
 
 ## 定位
 

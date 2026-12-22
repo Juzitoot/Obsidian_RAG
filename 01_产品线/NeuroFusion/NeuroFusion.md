@@ -4,11 +4,14 @@ type: product
 product: NeuroFusion
 status: active
 date: 2026-12-17
+confidence: mixed
 tags: [产品线]
 summary: 颅内SEEG多模态平台：融合+电极三维+AI定量+虚拟手术规划；SEEG与灵融是同一产品
 ---
 
 # NeuroFusion（SEEG 与灵融）
+
+> 信息性质（2026-12-22 回标）：本篇为 mixed——未标【判断】的章节按【事实】读（来源见文末，数字带截至日期）；标【判断】的章节为人为判断/规划，均未验证。待核项见 [[规范-通用-待核台账]]。
 
 ## 定位
 
@@ -48,7 +51,7 @@ summary: 颅内SEEG多模态平台：融合+电极三维+AI定量+虚拟手术�
 
 算法名：**HFEI = 致痫指数**（旧版只算高频，新版另补全频段 EI）；**SEEG-Net = 棘波算法**（第六类）。时间规格（计算窗口 / 步长 / 输出粒度）见 [[产品-NeuroFusion-算法窗口与输出粒度]]：HFO 逐采样点、Aperiodic/SourceSink 每 60 秒、Neural Fragility 125 ms、SEEG-Net 每秒。
 
-## 升级方向
+## 【判断】升级方向
 
 六类算法（含 SEEG-Net 棘波）、虚拟手术规划（脑区参考 + 布尔运算）、DSI/MEG 多模态扩展、DK/BA 图谱皮层着色、模型中心 / 科研分析 / 报告中心。
 

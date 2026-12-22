@@ -4,11 +4,14 @@ type: product
 product: BCI
 status: active
 date: 2026-12-22
+confidence: mixed
 tags: [方案, BCI病房, 脑电采集, Apollo]
 summary: 数字化脑电图机+Apollo：采集→视频→质控→AI分析→复核→报告六环节；19导/256–2048Hz/400万视频；兼容5种格式；AI检验单+一键报告；与数据底座/HIS/科研/远程联动
 ---
 
 # BCI病房方案：脑电采集与智能读图
+
+> 信息性质（2026-12-22 回标）：本篇为 mixed——未标【判断】的章节按【事实】读（来源见文末，数字带截至日期）；标【判断】的章节为人为判断/规划，均未验证。待核项见 [[规范-通用-待核台账]]。
 
 > 公司已有产品在脑机接口病房中的位置说明（对外版 + 内部版合并）。来源：公司《脑机接口病房解决方案：脑电采集与智能读图（对外版）》《脑机接口病房解决方案-脑电采集与读图》（2026-12-22 入库）
 
@@ -56,7 +59,7 @@ summary: 数字化脑电图机+Apollo：采集→视频→质控→AI分析→�
 
 竞品：博睿康 NeuSen ERP（NSM 系列）、润杰 WJ-1B、英智 actiCHamp Plus C、ANT Neuro eego、Brain Products actiCHamp Plus；读图软件 Persyst 15（约 70 种格式）、autoSCORE（Holberg+Natus 集成）、encevis（棘波敏感性 89%/特异性 70%，支持 14 家格式）、SCORE EEG、Ceribell 8 导头环。
 
-## 口径与边界
+## 【判断】口径与边界
 
 - AI 是**辅助**：报告必须医生复核签发；ERP 指标（P300 等）不能单独用于抑郁/精分/认知障碍诊断
 - autoSCORE **不用于 ICU 和新生儿**；encevis 等第三方算法的敏感性/特异性要带出处

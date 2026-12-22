@@ -4,11 +4,14 @@ type: project
 product: NeuroFusion
 status: active
 date: 2026-12-17
+confidence: mixed
 tags: [项目, 原型, 需求文档]
 summary: 通用主版本 Apollo_SEEG.html v9.155 + 需求说明书V1.6（222条/98页）
 ---
 
 # SEEG通用原型与需求说明书
+
+> 信息性质（2026-12-22 回标）：本篇为 mixed——未标【判断】的章节按【事实】读（来源见文末，数字带截至日期）；标【判断】的章节为人为判断/规划，均未验证。待核项见 [[规范-通用-待核台账]]。
 
 ## 目标
 

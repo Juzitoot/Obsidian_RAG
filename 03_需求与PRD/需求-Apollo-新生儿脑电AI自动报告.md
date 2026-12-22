@@ -4,11 +4,14 @@ type: requirement
 product: Apollo
 status: draft
 date: 2026-09-20
+confidence: judgment
 tags: [需求, PRD, NICU]
 summary: PRD V1.0：异常放电+发作事件；δ刷列P0算法需求排除
 ---
 
 # 新生儿脑电 AI 自动报告
+
+> 信息性质（2026-12-22 回标）：本篇整体为【判断】——需求与设计均为人为规划，不代表已实现；引用须带「据 X（日期）设计」。已实现状态以项目笔记与原型为准。待核项见 [[规范-通用-待核台账]]。
 
 ## 状态
 
