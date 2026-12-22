@@ -21,6 +21,7 @@ summary: 产品线 MOC：六条产品线 + 跨产品线通用入口
 
 - Apollo：[[产品-Apollo-AI能力图谱与边界]]
 - NeuroFusion：[[产品-NeuroFusion-功能清单V2.2]]、[[产品-NeuroFusion-算法窗口与输出粒度]]
+- 脑机接口病房：[[产品-BCI病房-现有产品定位与协同矩阵]]、[[方案-BCI-脑电采集与智能读图]]、[[方案-BCI-SEEG与实时监测]]
 
 ## 跨产品线通用
 
