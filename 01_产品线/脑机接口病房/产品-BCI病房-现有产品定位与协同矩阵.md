@@ -5,7 +5,7 @@ product: BCI
 status: active
 date: 2026-12-22
 tags: [方案, BCI病房, 产品位, 协同]
-summary: 我方已有产品在病房的位置：脑电图机=采集入口、Apollo=读图报告、实时监测=安全、NeuroFusion=SEEG定位、大数据平台=底座、远程=协同；6项暂未具备=销售包外采/集成缺口
+summary: 按2026-12-22新架构的产品位：数字化脑电图机+Artemis、实时监测(Artemis加监测报警)、Apollo、NeuroFusion、大数据平台(诊断/科研/远程)；6项暂未具备=外采/集成缺口
 ---
 
 # BCI病房：现有产品定位与协同矩阵
